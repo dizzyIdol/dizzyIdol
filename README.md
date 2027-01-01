@@ -35,7 +35,7 @@ Answers questions about your PDFs, and searches the web when the document doesn'
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/trace-dark.svg">
-  <img src="./assets/trace-light.svg" width="100%" alt="Experience timeline: Webmaster at IEEE IIIT Bhopal, Amazon ML Summer School trainee, AI/ML Lead at Axios, AI Research Intern at The Bean Code, Technical Program Intern at FounderSmith, Software Intern at SixSense since August 2026, Intern at NXP (Kinara AI) from January to June 2027.">
+  <img src="./assets/trace-light.svg" width="100%" alt="Experience timeline: Webmaster at IEEE IIIT Bhopal, Amazon ML Summer School trainee, AI/ML Lead at Axios, AI Research Intern at The Bean Code, Technical Program Intern at FounderSmith, Software Intern at SixSense from August 2026 to January 2027, Intern at NXP (Kinara AI) from January to June 2027.">
 </picture>
 
 ## Tools

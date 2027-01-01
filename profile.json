@@ -14,7 +14,7 @@
     {"role": "AI/ML Lead", "org": "Axios, Bhopal", "start": "2025-10", "end": "2026-05", "kind": "team"},
     {"role": "AI Research Intern", "org": "The Bean Code", "start": "2025-11", "end": "2026-03", "kind": "internship"},
     {"role": "Technical Program Intern", "org": "FounderSmith", "start": "2026-01", "end": "2026-03", "kind": "internship"},
-    {"role": "Software Intern", "org": "SixSense", "start": "2026-08", "end": null, "kind": "internship"},
+    {"role": "Software Intern", "org": "SixSense", "start": "2026-08", "end": "2027-01-08", "kind": "internship"},
     {"role": "Intern", "org": "NXP (Kinara AI)", "start": "2027-01-11", "end": "2027-06-25", "kind": "internship"}
   ]
 }
