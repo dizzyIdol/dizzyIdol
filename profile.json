@@ -1,0 +1,20 @@
+{
+  "name": "Aditi Mishra",
+  "tagline": ["Software developer working on", "backend systems and applied ML"],
+  "accounts": ["dizzyIdol", "Adi-1805"],
+  "now": {
+    "role": "Software intern",
+    "building": "Backend services and data pipelines for ML inference",
+    "exploring": ["LLM apps", "retrieval", "NLP"],
+    "college": "IIIT Bhopal"
+  },
+  "experience": [
+    {"role": "Webmaster", "org": "IEEE, IIIT Bhopal", "start": "2024-10", "end": "2025-10", "kind": "team"},
+    {"role": "Trainee", "org": "Amazon ML Summer School", "start": "2025-08", "end": "2025-09", "kind": "training"},
+    {"role": "AI/ML Lead", "org": "Axios, Bhopal", "start": "2025-10", "end": "2026-05", "kind": "team"},
+    {"role": "AI Research Intern", "org": "The Bean Code", "start": "2025-11", "end": "2026-03", "kind": "internship"},
+    {"role": "Technical Program Intern", "org": "FounderSmith", "start": "2026-01", "end": "2026-03", "kind": "internship"},
+    {"role": "Software Intern", "org": "SixSense", "start": "2026-08", "end": null, "kind": "internship"},
+    {"role": "Intern", "org": "NXP (Kinara AI)", "start": "2027-01-11", "end": "2027-06-25", "kind": "internship"}
+  ]
+}
